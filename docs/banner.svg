@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="ARA 4065 Planner banner">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14532d"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="24" fill="url(#g)"/>
+  <circle cx="1050" cy="70" r="90" fill="#ffffff" opacity="0.18"/><circle cx="120" cy="260" r="110" fill="#ffffff" opacity="0.14"/>
+  <text x="70" y="125" font-family="system-ui, sans-serif" font-size="64" font-weight="700" fill="#ffffff">ARA 4065 · Planner</text>
+  <text x="72" y="180" font-family="system-ui, sans-serif" font-size="30" fill="#fef3c7">Picnic &amp; Outdoor Party — Crystal core, local-first, EN/PT/ES</text>
+  <text x="72" y="232" font-family="system-ui, sans-serif" font-size="24" fill="#ffffff">🧺 Celebrations agent for outdoor gatherings</text>
+</svg>
